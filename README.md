@@ -1,6 +1,6 @@
 # claude-statusline
 
-> **[optionOS](https://optionos.app/)** — Stay in flow. Your agent gets it the first time. <!-- optionos -->
+> **[optionOS](https://optionos.app/)** — Your agent works. You stay in flow. <!-- optionos -->
 
 # I put the 5h + 7d rate-limit countdown on my Claude Code status line and stopped overshooting the cap
 
